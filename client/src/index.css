@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #FFF8E7 0%, #FFEDB3 50%, #FFE180 100%);
+    min-height: 100vh;
+    color: #403B38;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .card-cheese {
+    @apply bg-white rounded-3xl shadow-card p-6 border-2 border-cheese-200;
+  }
+
+  .btn-primary {
+    @apply bg-cheese-500 hover:bg-cheese-600 text-mouse-900 font-bold
+           py-3 px-8 rounded-2xl shadow-btn text-lg
+           transition-all duration-200 ease-in-out
+           active:scale-95 active:shadow-sm
+           disabled:opacity-50 disabled:cursor-not-allowed disabled:active:scale-100;
+  }
+
+  .btn-secondary {
+    @apply bg-white hover:bg-cheese-100 text-mouse-700 font-bold
+           py-3 px-8 rounded-2xl shadow-card text-lg border-2 border-cheese-300
+           transition-all duration-200 ease-in-out
+           active:scale-95 active:shadow-sm;
+  }
+
+  .btn-danger {
+    @apply bg-thief-500 hover:bg-thief-400 text-white font-bold
+           py-3 px-8 rounded-2xl shadow-btn text-lg
+           transition-all duration-200 ease-in-out
+           active:scale-95;
+  }
+
+  .input-cheese {
+    @apply bg-white border-2 border-cheese-300 rounded-2xl px-4 py-3
+           text-lg text-mouse-800 font-semibold
+           focus:outline-none focus:border-cheese-500 focus:ring-4 focus:ring-cheese-200
+           transition-all duration-200 w-full
+           placeholder:text-mouse-300;
+  }
+
+  .chip {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-bold;
+  }
+
+  .chip-host {
+    @apply bg-cheese-400 text-mouse-900;
+  }
+
+  .chip-ready {
+    @apply bg-green-400 text-white;
+  }
+
+  .page-container {
+    @apply min-h-screen flex flex-col items-center justify-center p-4;
+  }
+
+  .title-text {
+    font-family: 'Fredoka One', 'Nunito', cursive;
+    @apply text-4xl md:text-5xl font-bold;
+  }
+}
+
+@layer utilities {
+  .text-shadow-cheese {
+    text-shadow: 2px 2px 0px rgba(255, 201, 26, 0.5);
+  }
+}

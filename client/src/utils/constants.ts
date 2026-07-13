@@ -1,0 +1,29 @@
+// 游戏常量
+export const CONSTANTS = {
+  // 夜晚每个点数睁眼时间（秒）
+  NIGHT_WAKE_DURATION: 5,
+  // 两次叫号间隔（秒）
+  NIGHT_BETWEEN_DURATION: 2,
+  // 白天讨论时间（秒）
+  DAY_DISCUSSION_DURATION: 120,
+  // 讨论开始多久后可跳过（秒）
+  DISCUSSION_SKIP_AFTER_SECONDS: 30,
+  // 夜晚每个点数时长范围
+  NIGHT_WAKE_DURATION_MIN: 3,
+  NIGHT_WAKE_DURATION_MAX: 15,
+  // 讨论时长范围
+  DAY_DISCUSSION_DURATION_MIN: 30,
+  DAY_DISCUSSION_DURATION_MAX: 300,
+  // 投票时间（秒）
+  VOTE_DURATION: 30,
+  // 房间号长度
+  ROOM_CODE_LENGTH: 6,
+  // 最少/最多玩家数（MVP）
+  MIN_PLAYERS: 4,
+  MAX_PLAYERS: 5,
+  // 昵称长度限制
+  NICKNAME_MIN_LENGTH: 1,
+  NICKNAME_MAX_LENGTH: 12,
+  // 聊天消息长度限制
+  CHAT_MAX_LENGTH: 500,
+} as const;

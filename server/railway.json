@@ -1,0 +1,9 @@
+{
+  "build": {
+    "builder": "nixpacks/nodejs",
+    "buildCommand": "cd server && npm install && npm run build"
+  },
+  "start": {
+    "command": "cd server && npm start"
+  }
+}
